@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__langchain-docs__search_docs_by_lang_chain",
+      "mcp__langchain-docs__query_docs_filesystem_docs_by_lang_chain",
+      "Bash(awk -F',' 'NR==1 || /^[0-9]+,/' \"Alex_emails_march_04.csv\")",
+      "Bash(awk -F',' 'NR>1 {print $1}')",
+      "Bash(awk -F',' '{print $2}')",
+      "Bash(awk -F',' '{print $1, $3, $4}')",
+      "WebFetch(domain:langchain-ai.github.io)",
+      "WebSearch",
+      "Bash(deno run *)",
+      "Bash(node --input-type=module -e ' *)"
+    ]
+  }
+}
